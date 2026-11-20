@@ -335,3 +335,68 @@ Tarea de comunidad: responder por DM cada «REGALÍA» (mié 25) con el ejemplo 
 ### Añadido el 13 nov (a pedido de Gilberto)
 - **Cumpleaños del Lic. Claudio L. Pérez González** (socio de Auditoría y Banca): pieza con su foto recortada sobre el azul de marca. Publicada hoy a las 11:00 en IG + FB, LinkedIn, TikTok y Google Business. Sirve también como dato para E10 (rostros reales).
 - Metricool volvió a responder a las 10:50: la semana 23–29 nov quedó programada completa (19 publicaciones, tal como indica la tabla de arriba).
+
+---
+
+## Viernes 20 de noviembre de 2026 · Semana 5 (13–19 nov)
+
+**Contexto.** Semana de E8 (conciliaciones: PDF en LinkedIn mar 17 + imagen única en IG/FB/TikTok/Google mié 18), E9 (IG/FB a las 18:00 mié 18 y jue 19) y E7 (Google tipo foto, vie 13). Piezas: estados del RNC (vie 13), cumpleaños del Lic. Claudio (vie 13, añadida a pedido), diagnóstico «Faltan 7 semanas» (sáb 14), Lunes Fiscal 606/607 (lun 16), conciliaciones (mar 17–mié 18), Academy toma física (jue 19, aún acumula). No hubo reels ni videos del equipo en la semana (V3 y V4 no salieron). La semana 23–29 nov ya estaba programada; esta corrida programa **30 nov–6 dic**.
+
+### Métricas (13–19 nov) vs. semana 4 (6–12 nov)
+
+| Red | Seguidores | Alcance / vistas | Interacciones | vs. semana 4 |
+|---|---|---|---|---|
+| Instagram | 1,498 (+14; 18 ganados, 8 perdidos) | Alcance de cuenta 198 · vistas 848 · piezas gráficas del plan: 20.4 de alcance medio · cumpleaños 87 | 12 me gusta (9 en el cumpleaños) · 0 comentarios · 0 guardados | Cuenta 693 → 198 (sin fotos del equipo); piezas gráficas fiscales ≈20 → 20.4 (igual) |
+| Facebook | 28 (+2) | ≈6 impresiones de feed · 6 vistas de contenido | 6 | Sin video, vuelve a casi cero |
+| LinkedIn (página) | 36 (=) | 61 impresiones de contenido (34 en posts) · cumpleaños 20 | 2 clics | 66 → 61 (−8 %); clics 14 → 2 |
+| TikTok | 19 (+1) | 2,314 vistas en el período · 345 por post (6 posts; 397 sin la de ayer) | 7 me gusta · 3 compartidos | 285 → 345 por post (+21 %) |
+| Google Business Profile | — | 0 vistas de publicaciones (5 semanas) · 1 vista de fotos | — | Metricool no devuelve alcance ni clics del perfil |
+| YouTube | 28 (=) | 42 vistas, sin videos nuevos | — | 142 → 42 |
+
+### Mejores y peor
+1. **Cumpleaños del Lic. Claudio (vie 13) · IG alcance 87 (×4 la media) y 9 me gusta; TikTok 392; LinkedIn 20 impresiones (la mejor de la página).** Tercera semana seguida en que una persona real gana en las tres redes.
+2. **Diagnóstico «Faltan 7 semanas» (sáb 14) · TikTok 619 (la mejor de la semana)** y **Estados del RNC (vie 13) · IG 36 (la mejor pieza gráfica), TikTok 464.** Ambas a las 10:00 en TikTok; titular con pregunta o dato de «¿sabías que…?».
+- **Peor: conciliaciones como PDF en LinkedIn (mar 17) · 2 impresiones** (vs 18 del PDF de deducibles) y **Lunes Fiscal 606/607 en TikTok a las 18:00 · 171** (los Lunes Fiscal a las 10:00 sacaban 445–497).
+
+### Aprendizajes
+1. **En TikTok, 10:00 gana a 18:00 por segunda semana.** Esta semana: 10:00 → 464 y 619 de media 542; 18:00 → 171 y 339 (255). Semana 4: 313 vs 155. Coincide con el pico de Metricool (10:00 lun–sáb). TikTok vuelve a las 10:00 desde el 30 nov (E12).
+2. **Instagram a las 18:00 rinde menos que a las 12:00** (E9: 16 y 8 vs 36, 17 y 25 de las de 12:00). IG + FB quedan a las 12:00.
+3. **El PDF de LinkedIn no es una regla fija:** deducibles 18 impresiones, conciliaciones 2. La página tiene 36 seguidores y el alcance depende de que alguien comparta (la pieza de deducibles tuvo 1 compartido). LinkedIn se mueve con personas y con el perfil de Gilberto, no con el formato.
+
+### Resultado de experimentos anteriores
+- **E5 (encuesta LinkedIn).** Cerró el 18 nov. Metricool no expone los votos: **pendiente que Gilberto comparta el resultado** para publicarlo.
+- **E7 (Google tipo foto).** **Sin efecto**: 1 vista de fotos en la semana; las publicaciones siguen en 0. Metricool tampoco devuelve búsquedas, mapas ni clics del perfil (campos vacíos), así que la medición de Google hay que verla en el panel del perfil.
+- **E8 (misma pieza en dos formatos).** Imagen única: **positiva** en TikTok (339 vs 72 del carrusel de deducibles) e IG (16 vs 5). PDF en LinkedIn: **negativo** (2 vs 18). Se mantiene imagen única en todas las redes; el PDF solo cuando el tema lo pida.
+- **E9 (IG/FB 18:00).** **Negativo** (ver aprendizaje 2).
+- **E10 (rostro del equipo, vie 27) y E11 (regalía con números, mié 25)** se publican la semana 23–29: se evalúan el 27 nov y el 4 dic.
+
+### Experimentos para la semana 30 nov–6 dic
+- **E12 · TikTok a las 10:00** en todas las piezas (lun 30, mié 2, jue 3, sáb 5). Control: piezas a las 18:00 del 16 al 29 nov. Métrica: vistas medias por post.
+- **E13 · Rostro real en pieza educativa.** «5 documentos que tu auditor te pedirá en enero» (mié 2) con la foto de un socio de la reunión (créditos @Kheiner.pics y @annvisual_). Control: educativas gráficas sin persona (RNC IG 36 / TikTok 464; conciliaciones IG 16 / TikTok 339). Métrica: alcance IG, vistas TikTok, impresiones LinkedIn.
+
+### Vencimientos verificados para el Lunes Fiscal del 30 nov
+- Semana 30 nov–6 dic: TSS el jueves 3 de diciembre (tercer día hábil: mar 1, mié 2, jue 3). Sin otros vencimientos generales de la DGII. Próximos: IR-17 e IR-3 jue 10; 606/607 y anticipos mar 15; regalía pascual a más tardar dom 20; IT-1 e ISC lun 21. Fuentes: Calendario tributario 2026 (siemprealdia.co, basado en el calendario DGII) y verificación del 13 nov; sin feriados en la semana.
+
+### Programado para 30 nov–6 dic (Metricool, autoPublish)
+| Día | IG + FB | LinkedIn | TikTok (E12) | Google Business |
+|---|---|---|---|---|
+| Lun 30 | 12:00 Lunes Fiscal: esta semana se paga la TSS (jue 3) | 11:00 | 10:00 | 12:00 |
+| Mié 2 | 12:00 «5 documentos que tu auditor te pedirá en enero» (E13) | 11:00 | 10:00 | 12:00 |
+| Jue 3 | 12:00 Academy: rotación de inventario con ejemplo en RD$ | 11:00 | 10:00 (contenido de marca) | 12:00 |
+| Sáb 5 | 12:00 Diagnóstico «Menos de 4 semanas para cerrar 2026» | 11:00 | 10:00 (contenido de marca) | 12:00 |
+
+Tarea de comunidad: responder por DM cada «CIERRE» (mié 2) y cada «DIAGNÓSTICO» (sáb 5) con el guion de WhatsApp del plan.
+
+### Guiones de video para el equipo (mié 2 y vie 4 dic, 19:00; IG, FB, TikTok y YouTube Shorts)
+**V7 · Mié 2 · Pregúntale al auditor: «¿Qué me van a pedir en la auditoría?».** 0–2.4 s cortinilla · 2.4–5 s texto en pantalla «¿Qué te pedirá tu auditor?» · 5–25 s socio a cámara, mostrando con los dedos: «Cinco cosas: tus estados de cuenta de diciembre conciliados, el conteo firmado del inventario, las confirmaciones de saldos de clientes y proveedores, tus contratos de préstamos y la nómina cuadrada con la TSS. Si las tienes en enero, la auditoría va más rápido.» · 25–29 s «Guárdalo y compártelo con tu contador» · 1.5 s cierre de marca.
+**V8 · Vie 4 · «Un día de cierre en PGAM» (equipo).** 0–2.4 s cortinilla · 2.4–5 s texto «Diciembre en PGAM» · 5–24 s cuatro tomas de 4–5 s: conteo de inventario en pareja, revisión de estados de cuenta, reunión de equipo, un socio explicando un informe (sin datos de clientes a la vista) · voz en off: «Contamos, conciliamos, revisamos y te lo explicamos. Así se prepara un cierre tranquilo.» · 24–28 s «¿Preparamos el tuyo? Escríbenos DIAGNÓSTICO» · 1.5 s cierre de marca. Pedir autorización a cada persona que salga.
+
+### Textos para LinkedIn personal de Gilberto (semana 30 nov–6 dic)
+1. **Lun 30.** «Diciembre arranca con la TSS el jueves 3. Antes de pagar la factura, vale la pena cruzarla con la nómina del mes: las altas, bajas y cambios salariales que no se reportan a tiempo terminan en diferencias entre la TSS, el IR-3 y la contabilidad, y en una auditoría son de lo primero que revisamos.»
+2. **Mié 2 (amplifica E13).** «Cada enero pedimos los mismos cinco documentos para empezar una auditoría: estados de cuenta conciliados al 31 de diciembre, la toma física firmada, confirmaciones de saldos, contratos de préstamos y la nómina cuadrada con la TSS. Las empresas que los tienen listos terminan antes y con menos ajustes. Compartimos la lista en la página de PGAM Consulting.»
+3. **Vie 4.** «Una pregunta que hago a los gerentes en diciembre: ¿cuántos días pasa su inventario en el almacén? Con el costo de ventas y el inventario promedio se calcula en un minuto, y casi siempre revela productos que inmovilizan caja sin que nadie lo note.»
+
+### Pendientes para Gilberto
+- Resultado de la encuesta de LinkedIn (E5) para publicarlo.
+- Videos V3–V6 aún no se han publicado: sin video, Facebook y YouTube no se mueven.
+- Google Business: revisar en el panel del perfil las vistas y búsquedas de noviembre (Metricool no las trae).
