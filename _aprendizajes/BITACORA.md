@@ -400,3 +400,70 @@ Tarea de comunidad: responder por DM cada «CIERRE» (mié 2) y cada «DIAGNÓST
 - Resultado de la encuesta de LinkedIn (E5) para publicarlo.
 - Videos V3–V6 aún no se han publicado: sin video, Facebook y YouTube no se mueven.
 - Google Business: revisar en el panel del perfil las vistas y búsquedas de noviembre (Metricool no las trae).
+
+---
+
+## Viernes 27 de noviembre de 2026 · Semana 6 (20–26 nov)
+
+**Contexto.** Semana sin personas ni video: diagnóstico «¿Tu cierre ya tiene un plan?» (sáb 21), Lunes Fiscal agenda de diciembre (lun 23), regalía pascual con caso en RD$ (mié 25, E11; PDF de 3 páginas en LinkedIn) y Academy presupuesto 2027 (jue 26, solo un día de datos). TikTok seguía a las 18:00 (E12 empieza el 30 nov). E10 (foto del equipo) sale hoy vie 27: se evalúa el 4 dic. El equipo publicó directo en Facebook un post el vie 20 («siempre hay algo que aprender…», 0 interacciones). La semana 30 nov–6 dic ya estaba programada; esta corrida programa **7–13 dic**.
+
+### Métricas (20–26 nov) vs. semana 5 (13–19 nov)
+
+| Red | Seguidores | Alcance / vistas | Interacciones | vs. semana 5 |
+|---|---|---|---|---|
+| Instagram | 1,502 (+4; 16 ganados, 11 perdidos) | Alcance de cuenta 88 · vistas 333 · piezas del plan: 12 de alcance medio (regalía 19, Lunes 14, diagnóstico 11, Academy 4 en un día) | 3 (1 comentario) · 0 guardados · 0 compartidos | Cuenta 198 → 88 (−56 %); vistas 848 → 333; por pieza 20.4 → 12 |
+| Facebook | 28 (=) | 2 vistas de contenido · 1 impresión de feed | 1 | Sin video, en cero |
+| LinkedIn (página) | 36 (=) | 14 impresiones de contenido (posts: 3–4 cada uno) | 3 clics | 61 → 14 (−77 %) |
+| TikTok | 24 (+4) | 1,598 vistas en el período · 280 por post (305 sin la de ayer) | 7 me gusta · 0 compartidos | 345 → 280 por post (−19 %); seguidores +4 (mejor semana desde la 4) |
+| Google Business Profile | — | 0 vistas de publicaciones (6 semanas) · 0 de fotos | — | Igual |
+| YouTube | 28 (=) | 29 vistas, sin videos nuevos | — | 42 → 29 |
+
+### Mejores y peor
+1. **Regalía pascual con caso en RD$ (mié 25, E11) · IG 19 de alcance (la mejor de la semana), TikTok 332 (la mejor).** El ejemplo con números concretos fue lo único que subió algo sin persona ni video.
+2. **Diagnóstico «¿Tu cierre ya tiene un plan?» (sáb 21) · TikTok 296, IG 11 con 2 interacciones** y **Lunes Fiscal agenda de diciembre (lun 23) · TikTok 286, IG 14 con el único comentario de la semana.**
+- **Peor: LinkedIn completo (3–4 impresiones por post; el PDF de regalía, 4)** y **Academy presupuesto 2027 (IG 4, TikTok 205 en su primer día).** Tercera microlección en lista de Academy seguida: el formato lista se agotó.
+
+### Aprendizajes
+1. **Sin personas, todo cae.** Semana 4 con equipo: alcance IG 693; semana 5 con un cumpleaños: 198; semana 6 sin rostros: 88. Es la prueba en negativo de la regla: cada semana necesita al menos una pieza con personas reales, y ya no solo como pieza aparte (E13 y E15).
+2. **Los números concretos ganan a las listas** (E11 positivo, débil): regalía con RD$ fue la mejor en IG y TikTok; el presupuesto en lista, la peor. Todas las educativas y Academy pasan a «caso en RD$».
+3. **LinkedIn de página ya no se mueve con formato ni con texto** (PDF 4, imagen 3–4). Con 36 seguidores, depende de que Gilberto y el equipo compartan desde sus perfiles. Sin eso, la página es solo archivo.
+
+### Resultado de experimentos anteriores
+- **E10 (rostro del equipo, vie 27):** publicado hoy; se evalúa el 4 dic.
+- **E11 (caso en RD$, regalía):** **positivo débil** en IG (19 vs. 11–14 de la semana) y TikTok (332 vs. 286–296); **negativo** como PDF en LinkedIn (4). Se adopta el caso numérico en imagen única; se abandona el PDF.
+- **E12 (TikTok 10:00) y E13 (rostro en educativa, mié 2):** empiezan el 30 nov; se evalúan el 4 y el 11 dic. Esta semana confirma de nuevo que 18:00 rinde menos en TikTok (280 de media vs. 542 a las 10:00 en la semana 5).
+- **E5 (encuesta LinkedIn):** sigue pendiente el resultado de Gilberto.
+
+### Experimentos para la semana 7–13 dic
+- **E14 · Caso numérico en educativa y Academy.** Antigüedad de saldos con RD$ 1,200,000.00 (mié 9) y punto de equilibrio con RD$ 300,000.00 ÷ 40 % (jue 10). Control: microlecciones en lista (presupuesto 2027: IG 4, TikTok 205; toma física). Métrica: alcance IG, vistas TikTok, guardados.
+- **E15 · Rostro real en la oferta.** Diagnóstico «Faltan 19 días» (sáb 12) con la foto de dos socios de la reunión (créditos @Kheiner.pics y @annvisual_). Control: diagnósticos sin persona (sáb 21: IG 11, TikTok 296; sáb 14: TikTok 619 a las 10:00). Métrica: alcance IG, vistas TikTok, mensajes «DIAGNÓSTICO».
+
+### Vencimientos verificados para el Lunes Fiscal del 7 dic
+- Semana 7–13 dic: **IR-17 e IR-3 del período noviembre, jueves 10 de diciembre** (Calendario tributario 2026, siemprealdia.co, basado en el calendario DGII). Sin otros vencimientos generales; sin feriados nacionales en la semana.
+- Próximos: 606/607 y anticipos del ISR mar 15; regalía pascual a más tardar dom 20; IT-1 e ISC lun 21.
+- **Ley 30-26:** desde el 1 de julio de 2026 la retención del art. 309 (honorarios, servicios, alquileres a personas físicas) pasó del 10 % al 15 % «en los supuestos indicados por la DGII» (siemprealdia.co, guía IR-17). Como la fuente no es oficial y no detalla los supuestos, las piezas solo dicen «confirma la tasa vigente» sin publicar porcentajes. ITBIS retenido a personas físicas por servicios: 100 % (guía DGII Retenciones ISR-ITBIS).
+
+### Programado para 7–13 dic (Metricool, autoPublish; 16 publicaciones verificadas)
+| Día | IG + FB | LinkedIn | TikTok | Google Business |
+|---|---|---|---|---|
+| Lun 7 | 12:00 Lunes Fiscal: este jueves 10 vencen tus retenciones | 11:00 | 10:00 | 12:00 |
+| Mié 9 | 12:00 «¿Cuánto de lo que te deben ya es difícil de cobrar?» (E14) | 11:00 | 10:00 | 12:00 |
+| Jue 10 | 12:00 Academy: punto de equilibrio en un minuto (Diplomado, E14) | 11:00 | 10:00 (contenido de marca) | 12:00 |
+| Sáb 12 | 12:00 Diagnóstico «Faltan 19 días» con foto de socios (E15) | 11:00 | 10:00 (contenido de marca) | 12:00 |
+
+Tarea de comunidad: responder por DM cada «CARTERA» (mié 9) con la plantilla de antigüedad de saldos y cada «DIAGNÓSTICO» (sáb 12) con el guion de WhatsApp.
+
+### Guiones de video para el equipo (mié 9 y vie 11 dic, 19:00; IG, FB, TikTok y YouTube Shorts)
+**V9 · Mié 9 · Pregúntale al auditor: «¿Ese cliente te va a pagar?».** 0–2.4 s cortinilla · 2.4–5 s texto «¿Cuánto de lo que te deben ya no vas a cobrar?» · 5–24 s socio a cámara con una hoja impresa: «Ordena tus cuentas por cobrar por días de atraso. Si de un millón doscientos, doscientos cuarenta mil tienen más de noventa días, uno de cada cinco pesos está en riesgo. Antes del 31: confírmalo con el cliente, llama, y si no hay forma, conversa con tu contador sobre la estimación.» · 24–28 s «Guárdalo y escríbenos CARTERA» · 1.5 s cierre de marca.
+**V10 · Vie 11 · «Lo que hacemos en diciembre» (equipo, refuerza E15).** 0–2.4 s cortinilla · 2.4–5 s texto «Diciembre en PGAM» · 5–24 s cuatro tomas de 4–5 s: dos socios conversando con una carpeta, alguien del equipo revisando una conciliación, una reunión corta de equipo, un apretón de manos en la puerta (sin datos de clientes a la vista) · voz en off: «Faltan pocos días para cerrar el año. Lo revisamos contigo, con calma y con tus números claros.» · 24–28 s «Escríbenos DIAGNÓSTICO» · 1.5 s cierre de marca. Pedir autorización a cada persona que salga.
+
+### Textos para LinkedIn personal de Gilberto (semana 7–13 dic)
+1. **Lun 7.** «Este jueves 10 vencen las retenciones de noviembre (IR-17 e IR-3). Una recomendación para los equipos de cuentas por pagar: revisen que el sistema aplique las tasas vigentes desde julio con la Ley 30-26. Una tasa vieja en el maestro de proveedores se repite en cada pago y aparece meses después en los cruces.»
+2. **Mié 9 (amplifica E14).** «En casi todas las auditorías de cierre pedimos la antigüedad de saldos de cuentas por cobrar. El total suele verse bien; el detalle no. Cuando una quinta parte de la cartera pasa de 90 días, la conversación deja de ser contable y pasa a ser de caja. Compartimos un ejemplo en la página de PGAM Consulting.»
+3. **Vie 11 (amplifica E15).** «Diciembre es el mes en que más se nota el valor de sentarse 20 minutos con alguien que mire los números con calma. Esta semana nuestros socios están dedicando tiempo a eso: diagnósticos cortos, sin costo, para que cada empresa sepa qué priorizar antes del 31.»
+
+### Pendientes para Gilberto
+- **Compartir desde su perfil personal** las piezas de la página (LinkedIn de página: 14 impresiones en la semana).
+- Resultado de la encuesta de LinkedIn (E5).
+- Videos V3–V10 sin grabar: sin video, Facebook (2 vistas) y YouTube (29) siguen sin moverse.
+- Confirmar con la DGII o el texto de la Ley 30-26 las nuevas tasas de retención, si quiere una pieza con porcentajes.
