@@ -467,3 +467,73 @@ Tarea de comunidad: responder por DM cada «CARTERA» (mié 9) con la plantilla 
 - Resultado de la encuesta de LinkedIn (E5).
 - Videos V3–V10 sin grabar: sin video, Facebook (2 vistas) y YouTube (29) siguen sin moverse.
 - Confirmar con la DGII o el texto de la Ley 30-26 las nuevas tasas de retención, si quiere una pieza con porcentajes.
+
+---
+
+## Viernes 4 de diciembre de 2026 · Semana 7 (27 nov–3 dic)
+
+**Contexto.** Semana con una pieza de personas como tema (E10, equipo, vie 27) y una de rostro en educativa (E13, documentos del auditor, mié 2). Piezas: equipo (vie 27), diagnóstico «Diciembre empieza el martes» (sáb 28), Lunes Fiscal TSS (lun 30), documentos del auditor (mié 2), Academy rotación de inventario (jue 3, un día de datos). TikTok pasó a las 10:00 desde el 30 nov (E12); vie 27 y sáb 28 aún salieron a las 18:00. Sin reels ni videos. **Nuevo:** aparecen programadas desde otra sesión (27 nov, 23:27–23:50) las series «Viernes de Control» (KPI/KRI/KCI) y «Martes Emprendedor» hasta el 18 dic en IG+FB, LinkedIn, TikTok y Google: se respetan y no se duplican. La semana 7–13 dic ya estaba programada; esta corrida programa **14–20 dic**.
+
+### Métricas (27 nov–3 dic) vs. semana 6 (20–26 nov)
+
+| Red | Seguidores | Alcance / vistas | Interacciones | vs. semana 6 |
+|---|---|---|---|---|
+| Instagram | 1,507 (+5; 14 ganados, 8 perdidos) | Alcance de cuenta 115 · vistas 316 · piezas del plan: 22 de alcance medio (equipo 48, Lunes 19, documentos 16, diagnóstico 15, Academy 12 en un día) | 7 (incl. 1 compartido en documentos) · 0 comentarios · 0 guardados | Cuenta 88 → 115 (+31 %); por pieza 12 → 22 (+83 %) |
+| Facebook | 29 (+1) | 9 vistas de contenido · 6 impresiones de feed (todas el vie 27, equipo) | 0 | 2 → 9 vistas |
+| LinkedIn (página) | 36 (=) | 20 impresiones de contenido (posts: diagnóstico 7, Lunes 7, equipo 5, documentos 2) | 0 clics | 14 → 20 (+43 %) |
+| TikTok | 28 (+4) | 1,682 vistas de los 5 posts del período · 336 por post | 10 interacciones · 13 visitas al perfil | 280 → 336 por post (+20 %); seguidores 24 → 28 |
+| Google Business Profile | — | 0 vistas de publicaciones (7 semanas) | — | Igual; Metricool no trae búsquedas ni clics |
+| YouTube | 28 (=) | 14 vistas, sin videos nuevos | — | 29 → 14 |
+
+### Mejores y peor
+1. **Equipo «Detrás de cada cierre hay un equipo» (vie 27, E10) · IG 48 de alcance (×2.2 la media), TikTok 541 (la mejor de la semana), FB 6 impresiones (todo el FB de la semana).** Cuarta confirmación: cuando las personas son el tema, la pieza gana en todas las redes.
+2. **Lunes Fiscal TSS (lun 30) · TikTok 377 (10:00), IG 19, LinkedIn 7** y **diagnóstico (sáb 28) · TikTok 351 (18:00), LinkedIn 7.**
+- **Peor: documentos del auditor con foto de socios (mié 2, E13) · TikTok 150, LinkedIn 2, IG 16** (aunque tuvo el único compartido de IG). La foto como fondo de una lista no funciona como la foto como tema.
+
+### Aprendizajes
+1. **Personas como tema, no como decoración.** E10 (equipo como mensaje) duplicó el alcance; E13 (foto detrás de una lista) quedó por debajo de las piezas gráficas. Las piezas de personas necesitan que el texto hable de ellas.
+2. **La hora de TikTok no está resuelta.** Esta semana 18:00 → 541 y 351 (media 446); 10:00 → 377, 150 y 263 (263, con dos piezas aún acumulando). En la semana 5 fue al revés (10:00 ganó). El tema pesa más que la hora; hace falta comparar en la misma semana.
+3. **La recuperación vino de las piezas con personas y de TikTok, no de LinkedIn.** LinkedIn de página sube un poco (20 impresiones) pero sigue sin clics; sin que Gilberto comparta desde su perfil, no crece.
+
+### Resultado de experimentos anteriores
+- **E10 (equipo, vie 27): positivo.** IG 48 vs. 12 de media de la semana 6; TikTok 541 vs. 280.
+- **E12 (TikTok 10:00): no concluyente.** 10:00 → 263 de media (2 piezas con menos de 3 días) vs. 446 a las 18:00 en la misma semana. Se reevalúa el 11 dic con las piezas maduras y con E16.
+- **E13 (rostro en educativa, mié 2): negativo.** IG 16 (vs. 20 de las gráficas), TikTok 150, LinkedIn 2. Se mantiene la foto solo cuando las personas son el tema.
+- **E11:** cerrado la semana pasada (caso en RD$ adoptado). **E14 y E15** salen 9–12 dic: se evalúan el 11 y el 18 dic.
+- **E5 (encuesta LinkedIn):** sigue pendiente el resultado.
+
+### Experimentos para la semana 14–20 dic
+- **E16 · TikTok 10:00 vs. 18:00 en la misma semana.** Lun 14 y jue 17 a las 18:00; mié 16 y sáb 19 a las 10:00 (las series de mar 15 y vie 18 van a las 10:00). Métrica: vistas por post a 7 días.
+- **E17 · Pregunta cerrada para comentar.** Compras sin comprobante (mié 16) cierra con «A) todas, B) casi todas, C) me toca revisar» en IG/FB/TikTok y con rangos de porcentaje en LinkedIn. Control: piezas con «guárdalo» (0 comentarios en IG esta semana). Métrica: comentarios por pieza.
+
+### Vencimientos verificados para el Lunes Fiscal del 14 dic
+- **Martes 15 de diciembre:** Formatos 606, 607, 608 y 609 del período noviembre y anticipo mensual del ISR (Calendario tributario 2026 de siemprealdia.co, basado en el de la DGII; el calendario oficial en dgii.gov.do no se pudo leer día por día).
+- **Domingo 20:** plazo legal de la regalía pascual (Código de Trabajo). **IT-1 e ISC de noviembre: lunes 21** (el 20 cae domingo). Sin feriados en la semana.
+
+### Programado para 14–20 dic (Metricool, autoPublish; 16 publicaciones nuevas)
+| Día | IG + FB | LinkedIn | TikTok (E16) | Google Business |
+|---|---|---|---|---|
+| Lun 14 | 12:00 Lunes Fiscal: martes 15, 606, 607 y anticipo | 11:00 | 18:00 | 12:00 |
+| Mar 15 | (otra sesión) 12:00 Martes Emprendedor | 11:00 | 10:00 | — |
+| Mié 16 | 12:00 «Una compra sin comprobante válido te cuesta más» (E17) | 11:00 | 10:00 | 12:00 |
+| Jue 17 | 12:00 Academy: punto de reorden (Inventarios) | 11:00 | 18:00 (contenido de marca) | 12:00 |
+| Vie 18 | (otra sesión) 12:00 Viernes de Control: KPI | 11:00 | 10:00 | 12:00 |
+| Sáb 19 | 12:00 Diagnóstico «Faltan 12 días» | 11:00 | 10:00 (contenido de marca) | 12:00 |
+
+Tarea de comunidad: responder cada comentario A/B/C del mié 16 (a los «C», ofrecer revisar por DM) y cada «DIAGNÓSTICO» del sáb 19 con el guion de WhatsApp.
+
+### Guiones de video para el equipo (mié 16 y vie 18 dic, 19:00; IG, FB, TikTok y YouTube Shorts)
+**V11 · Mié 16 · Pregúntale al auditor: «¿Esa factura te sirve?».** 0–2.4 s cortinilla · 2.4–5 s texto «¿Tu compra tiene comprobante?» · 5–24 s socio a cámara con dos facturas en la mano: «Esta tiene comprobante fiscal válido: el ITBIS lo adelantas y el gasto se deduce. Esta no: ese ITBIS lo pierdes. En una compra de cien mil pesos, son dieciocho mil. Antes del 31, pide el comprobante de cada compra de diciembre.» · 24–28 s «Coméntanos: A, B o C» · 1.5 s cierre de marca.
+**V12 · Vie 18 · «Quién está detrás de tu cierre» (refuerza E10).** 0–2.4 s cortinilla · 2.4–5 s texto «Ellos revisan tus números» · 5–24 s tres personas del equipo, 5–6 s cada una, diciendo su nombre, su área y una frase: «Lo que más disfruto de diciembre es…» (sin datos de clientes a la vista) · 24–28 s «Cierra 2026 con nosotros. Escríbenos DIAGNÓSTICO» · 1.5 s cierre de marca. Pedir autorización a cada persona que salga.
+
+### Textos para LinkedIn personal de Gilberto (semana 14–20 dic)
+1. **Lun 14.** «Martes 15: Formatos 606 y 607 de noviembre y anticipo del ISR. Un consejo para estos días: concilien el 606 contra el registro de compras antes de enviarlo. Corregir una diferencia hoy toma minutos; rectificar en marzo toma días.»
+2. **Mié 16 (amplifica E17).** «En casi todas las revisiones de cierre encontramos lo mismo: compras sin comprobante fiscal válido. En una compra de RD$ 100,000.00, son RD$ 18,000.00 de ITBIS que no se adelantan, más un gasto que no se deduce. Pregunta honesta para los gerentes de finanzas: ¿qué porcentaje de sus compras llega sin comprobante?»
+3. **Vie 18.** «Hoy quiero reconocer al equipo de PGAM Consulting. Diciembre es nuestro mes más exigente y lo están llevando con la calma y el cuidado que nuestros clientes merecen.» (Ideal con una foto real del equipo de esta semana.)
+
+### Pendientes para Gilberto
+- **Compartir desde su perfil personal** las piezas de la página: LinkedIn sigue sin clics.
+- **Fotos o video corto del equipo trabajando** (V12): es lo único que ha movido todas las redes cuatro semanas seguidas.
+- Confirmar quién programó las series «Viernes de Control» y «Martes Emprendedor» y si siguen después del 18 dic, para no duplicar.
+- Resultado de la encuesta de LinkedIn (E5).
+- Google Business: revisar vistas y búsquedas en el panel del perfil (Metricool devuelve 0 en publicaciones desde hace 7 semanas).
