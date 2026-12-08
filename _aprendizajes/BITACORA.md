@@ -507,8 +507,9 @@ Tarea de comunidad: responder por DM cada «CARTERA» (mié 9) con la plantilla 
 - **E17 · Pregunta cerrada para comentar.** Compras sin comprobante (mié 16) cierra con «A) todas, B) casi todas, C) me toca revisar» en IG/FB/TikTok y con rangos de porcentaje en LinkedIn. Control: piezas con «guárdalo» (0 comentarios en IG esta semana). Métrica: comentarios por pieza.
 
 ### Vencimientos verificados para el Lunes Fiscal del 14 dic
-- **Martes 15 de diciembre:** Formatos 606, 607, 608 y 609 del período noviembre y anticipo mensual del ISR (Calendario tributario 2026 de siemprealdia.co, basado en el de la DGII; el calendario oficial en dgii.gov.do no se pudo leer día por día).
-- **Domingo 20:** plazo legal de la regalía pascual (Código de Trabajo). **IT-1 e ISC de noviembre: lunes 21** (el 20 cae domingo). Sin feriados en la semana.
+- **Martes 15 de diciembre:** Formatos 606, 607, 608 y 609 del período noviembre y anticipo mensual del ISR (**verificado el 8 dic en el Calendario del contribuyente 2026 oficial de la DGII**, que Gilberto adjuntó: «15 · Anticipo mensual ISR … Remisión de información Formatos de Envío 606, 607, 608 y 609»).
+- **Domingo 20:** plazo legal de la regalía pascual (Código de Trabajo). **IT-1 e ISC de noviembre: lunes 21** (el 20 cae domingo; el calendario oficial lo pone el 21). Sin feriados en la semana.
+- Calendario oficial, enero 2027 (para los Lunes Fiscal siguientes): feriados 1, 4 (Santos Reyes), 21 y 25 de enero; IR-3 e IR-17 lun 11; anticipo ISR y 606/607/608/609 vie 15; IT-1 e ISC mié 20; IR-2 de cierre 30 sep el 28. El calendario de la DGII no incluye la TSS.
 
 ### Programado para 14–20 dic (Metricool, autoPublish; 16 publicaciones nuevas)
 | Día | IG + FB | LinkedIn | TikTok (E16) | Google Business |
