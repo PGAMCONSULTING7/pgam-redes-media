@@ -538,3 +538,70 @@ Tarea de comunidad: responder cada comentario A/B/C del mié 16 (a los «C», of
 - Confirmar quién programó las series «Viernes de Control» y «Martes Emprendedor» y si siguen después del 18 dic, para no duplicar.
 - Resultado de la encuesta de LinkedIn (E5).
 - Google Business: revisar vistas y búsquedas en el panel del perfil (Metricool devuelve 0 en publicaciones desde hace 7 semanas).
+
+---
+
+## Viernes 11 de diciembre de 2026 · Semana 8 (4–10 dic)
+
+**Contexto.** Semana sin ninguna pieza con personas como tema. Piezas del plan: diagnóstico «Menos de 4 semanas» (sáb 5), Lunes Fiscal retenciones (lun 7), antigüedad de saldos con RD$ 1,200,000.00 (mié 9, E14) y Academy punto de equilibrio (jue 10, E14, un día de datos). De la otra sesión: Viernes de Control KRI/KPI/KCI (vie 4) y Martes Emprendedor «separa tus finanzas» (mar 8). TikTok a las 10:00 toda la semana. **Las piezas de las series (vie 4 y mar 8, y antes mar 1) no aparecen en la analítica de TikTok**: en IG, FB y LinkedIn sí. Hay que revisar en Metricool si esas publicaciones de TikTok fallan. La semana 14–20 dic ya estaba programada; esta corrida programa **21–27 dic**.
+
+### Métricas (4–10 dic) vs. semana 7 (27 nov–3 dic)
+
+| Red | Seguidores | Alcance / vistas | Interacciones | vs. semana 7 |
+|---|---|---|---|---|
+| Instagram | 1,502 (−5; 5 ganados, 6 perdidos) | Alcance de cuenta 105 · vistas 301 · piezas del plan: 11.5 de alcance medio (diagnóstico 13, Lunes 12, cartera 13, Academy 8 en un día); series: KCI 15, Martes Emprendedor 19 | **0 en todas las piezas** (0 comentarios, 0 guardados, 0 compartidos) | Cuenta 115 → 105 (−9 %); por pieza 22 → 11.5 (−48 %) |
+| Facebook | 31 (+2) | 3 vistas de contenido · 2 impresiones de feed | 0 | 9 → 3 vistas |
+| LinkedIn (página) | 36 (=) | **78 impresiones** (Martes Emprendedor 66, KCI 8, Lunes 4, cartera 3, Academy y diagnóstico ~0) | 3 interacciones (2 clics y 1 comentario en Martes Emprendedor; 1 comentario en Lunes) | 20 → 78 (×3.9), casi todo por un post |
+| TikTok | 31 (+3) | 984 vistas de los 4 posts del plan · 246 por post (Academy 397 en un día, Lunes 365, cartera 125, diagnóstico 97) · 1,264 vistas de video en el período | 8 interacciones · 4 visitas al perfil | 336 → 246 por post (−27 %) |
+| Google Business Profile | — | 0 vistas de publicaciones (8 semanas) · 3 publicaciones contadas | — | Igual |
+| YouTube | 29 (+1) | 6 vistas, sin videos nuevos | — | 14 → 6 |
+
+Piezas de la semana 7 ya maduras (IG alcance / TikTok vistas): equipo 61 / 544 · diagnóstico 28 nov 22 / 352 · Lunes TSS 25 / 379 · documentos 33 (7 interacciones) / 153 · Academy rotación 23 / 447.
+
+### Mejores y peor
+1. **Academy punto de equilibrio (jue 10, E14) · TikTok 397 en su primer día (la mejor de la semana).** Junto con rotación (447) confirma que la «fórmula + caso en RD$» de Academy es el formato más fuerte de TikTok sin personas.
+2. **Martes Emprendedor «separa tus finanzas» (mar 8, otra sesión) · LinkedIn 66 impresiones, 2 clics, 1 comentario (el mejor post de la página desde octubre) e IG 19 (el mejor de la semana).** Texto corto (~350 caracteres), consejo práctico de tres pasos y etiquetas de cuentas de clientes.
+- **Peor: diagnóstico «Menos de 4 semanas» (sáb 5) · TikTok 97 (la peor desde octubre), IG 13, LinkedIn 0.** Quinto sábado seguido con cuenta regresiva del diagnóstico: el formato está gastado.
+
+### Aprendizajes
+1. **Sin personas, todo cae (segunda confirmación).** Semana 7 con equipo: 22 de alcance por pieza en IG; semana 8 sin rostros: 11.5 y cero interacciones. Cada semana necesita una pieza donde las personas sean el tema.
+2. **En TikTok manda el tema:** Lunes Fiscal y Academy con fórmula rinden 365–447; diagnóstico y educativas de lista o cartera, 97–153, a la misma hora (10:00). La hora sigue en prueba (E16), pero el tema explica más varianza que la hora.
+3. **En LinkedIn, lo corto y práctico funciona mejor que lo largo.** Los posts largos del plan (900–1,400 caracteres) se quedaron en 0–4 impresiones; el post corto de la serie llegó a 66 con clics y comentario.
+
+### Resultado de experimentos anteriores
+- **E12 (TikTok 10:00), cerrado: no concluyente.** Con piezas maduras, 10:00 → 261 de media (6 piezas) vs. 18:00 → 448 (2 piezas, una de ellas la del equipo). La diferencia la explica el tema; la comparación limpia es E16 (14–19 dic).
+- **E14 (caso numérico): positivo en Academy, neutro en educativa.** Academy punto de equilibrio 397 en TikTok en un día (vs. 205 de presupuesto en lista); cartera con RD$ quedó en 125 (TikTok) y 13 (IG). Se mantiene el caso numérico en Academy; en educativa se prueba un tema de actualidad (amnistía).
+- **E13: cerrado (negativo) la semana pasada. E15** (foto de socios en el diagnóstico) sale mañana sáb 12; **E16 y E17** salen 14–19 dic. Se evalúan el 18 dic.
+- **E5 (encuesta LinkedIn):** sigue sin resultado.
+
+### Experimentos para la semana 21–27 dic
+- **E18 · LinkedIn corto.** Todos los posts de la página a ≤ 600 caracteres más una línea en inglés (antes 900–1,400). Control: posts largos de la semana 8 (0–4 impresiones). Métrica: impresiones y clics por post.
+- **E19 · Oferta con entregable concreto, no cuenta regresiva.** Diagnóstico «Empieza enero con 3 prioridades claras» (dom 27), que dice qué se lleva la persona (agenda fiscal de enero, pendientes del cierre, prioridades del trimestre). Control: cuentas regresivas (sáb 5: TikTok 97, IG 13). Métrica: vistas TikTok, alcance IG y mensajes «DIAGNÓSTICO».
+- E16 sigue sumando muestra: TikTok a las 18:00 el lun 21 y sáb 26; a las 10:00 el mié 23, jue 24 y dom 27.
+
+### Vencimientos verificados para el Lunes Fiscal del 21 dic
+- **ITBIS (IT-1) e ISC de noviembre: lunes 21 de diciembre** (el 20 cae domingo). Calendario del contribuyente 2026 de la DGII (dgii.gov.do); misma lectura que el 4 dic. Feriado: viernes 25 (Navidad).
+- **Amnistía fiscal (Ley 30-26, art. 8; Norma General 04-26): vence el 31 de diciembre de 2026** (noticia DGII del 26 nov 2026). Aplica a personas físicas, jurídicas, entes sin personalidad jurídica y sucesiones indivisas; deudas firmes, en recurso o determinadas de oficio por omisión; se paga el impuesto más recargos e intereses del primer año (en recurso: hasta un año de intereses); solicitud por la OFV o la Administración Local. La noticia no detalla porcentajes: las piezas no los publican.
+- Enero 2027 (calendario oficial): IR-17 e IR-3 lun 11; anticipo ISR y 606/607/608/609 vie 15; IT-1 e ISC mié 20; feriados 1, 4, 21 y 25.
+
+### Programado para 21–27 dic (Metricool, autoPublish; 19 publicaciones nuevas)
+| Día | IG + FB 12:00 | LinkedIn 11:00 (E18) | TikTok | Google Business 12:00 |
+|---|---|---|---|---|
+| Lun 21 | Lunes Fiscal: hoy vence tu IT-1 de noviembre | sí | 18:00 | sí |
+| Mar 22 | (otra sesión) Martes Emprendedor: piloto pequeño | (otra sesión) | (otra sesión) 10:00 | — |
+| Mié 23 | La amnistía fiscal vence el 31 de diciembre | sí | 10:00 | sí |
+| Jue 24 | Feliz Navidad con la foto del equipo (personas como tema) | sí | 10:00 | — |
+| Sáb 26 | Academy: ¿tu toma física cuadra con el sistema? (RD$ 34,000.00) | sí | 18:00 (contenido de marca) | sí |
+| Dom 27 | Diagnóstico «Empieza enero con 3 prioridades claras» (E19) | sí | 10:00 (contenido de marca) | sí |
+
+Tarea de comunidad: responder cada «AMNISTÍA» (mié 23) ofreciendo revisar el estado de cuenta en la OFV con el cliente, cada comentario de deseos para 2027 (jue 24) y cada «DIAGNÓSTICO» (dom 27) con el guion de WhatsApp.
+
+### Guiones de video para el equipo (IG, FB, TikTok y YouTube Shorts)
+**V13 · Mié 23 · «La amnistía vence el 31».** 0–2.4 s cortinilla · 2.4–5 s texto «¿Tienes deudas con la DGII?» · 5–24 s socio a cámara: «Hasta el 31 de diciembre está abierta la amnistía de la Ley 30-26. Si tienes una deuda firme, en recurso o determinada de oficio, puedes regularizarla pagando el impuesto y solo los recargos e intereses del primer año, según el caso. Entra a la Oficina Virtual, revisa tu estado de cuenta y, si ves algo pendiente, lo conversamos.» · 24–28 s «Escríbenos AMNISTÍA» · 1.5 s cierre de marca.
+**V14 · Jue 24 · «Un deseo para 2027» (personas como tema).** 0–2.4 s cortinilla · 2.4–5 s texto «Feliz Navidad de PGAM» · 5–24 s cuatro o cinco personas del equipo, 4 s cada una: nombre y «Para 2027 le deseo a tu negocio…» (una frase) · 24–28 s «Gracias por tu confianza» · 1.5 s cierre de marca. Pedir autorización a cada persona.
+
+### Pendientes para Gilberto
+- **Una foto nueva del equipo** (la de Navidad reutiliza la foto grupal de la reunión de socios; ya salió el 27 nov).
+- **Revisar en Metricool las publicaciones de TikTok de las series** (Viernes de Control y Martes Emprendedor): no aparecen en la analítica desde el 1 dic.
+- Confirmar si las series siguen en 2027 (Martes Emprendedor llega al 29 dic; Viernes de Control terminó el 18).
+- Compartir desde su perfil personal; resultado de E5; Google Business sigue en 0 vistas en Metricool (revisar el panel del perfil).
