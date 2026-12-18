@@ -605,3 +605,71 @@ Tarea de comunidad: responder cada «AMNISTÍA» (mié 23) ofreciendo revisar el
 - **Revisar en Metricool las publicaciones de TikTok de las series** (Viernes de Control y Martes Emprendedor): no aparecen en la analítica desde el 1 dic.
 - Confirmar si las series siguen en 2027 (Martes Emprendedor llega al 29 dic; Viernes de Control terminó el 18).
 - Compartir desde su perfil personal; resultado de E5; Google Business sigue en 0 vistas en Metricool (revisar el panel del perfil).
+
+---
+
+## Viernes 18 de diciembre de 2026 · Semana 9 (11–17 dic)
+
+**Contexto.** Piezas del plan: diagnóstico «Faltan 19 días» con foto de socios (sáb 12, E15), Lunes Fiscal 606/607 (lun 14, TikTok 18:00), compras sin comprobante con pregunta A/B/C (mié 16, E17, TikTok 10:00) y Academy punto de reorden (jue 17, TikTok 18:00, un día de datos). De otras sesiones: Viernes de Control KRI (vie 11), Martes Emprendedor (mar 15) y **una serie nueva de 9 partes sobre responsabilidad penal de la empresa y compliance (Código Penal, Ley 74-25), a las 8:00 en IG+FB+LinkedIn del 14 al 22 dic**. Instagram y LinkedIn recibieron ~2 publicaciones por día. Las piezas de las series siguen **sin aparecer en la analítica de TikTok** (tampoco el Martes Emprendedor del 15). La semana 21–27 dic ya estaba programada; esta corrida programa **28 dic–3 ene**.
+
+### Métricas (11–17 dic) vs. semana 8 (4–10 dic)
+
+| Red | Seguidores | Alcance / vistas | Interacciones | vs. semana 8 |
+|---|---|---|---|---|
+| Instagram | 1,498 (−4; 8 ganados, 13 perdidos) | Alcance de cuenta 119 · vistas 376 · piezas del plan: 18 de alcance medio (diagnóstico 36, compras 13, Lunes 12, Academy 11 en un día); series: KRI 23, Martes Emprendedor 16, compliance 10–16 | 6 (5 en el diagnóstico con foto, más 1 guardado) · 0 comentarios | Cuenta 105 → 119 (+13 %); por pieza 11.5 → 18 (+57 %); pérdida de seguidores 6 → 13 |
+| Facebook | 31 (=) | 3 vistas de contenido · 3 impresiones (Lunes y diagnóstico) | 0 | Igual (3 → 3) |
+| LinkedIn (página) | 37 (+1) | 12 impresiones de contenido en la semana (posts del plan 0–2 cada uno; compliance 1–2) | 0 clics | 78 → 12 (−85 %; la semana 8 la inflaba un solo post de 66) |
+| TikTok | 32 (+1) | 1,832 vistas de video en el período · 4 posts del plan: 345 por post (compras 428, diagnóstico 383, Lunes 371, Academy 199 en un día) | 9 interacciones · 11 visitas al perfil | 246 → 345 por post (+40 %); vistas 1,264 → 1,832 (+45 %) |
+| Google Business Profile | — | 0 vistas de publicaciones (9 semanas) | — | Igual |
+| YouTube | 29 (=) | 17 vistas, sin videos nuevos | — | 6 → 17 |
+
+Piezas de la semana 8 ya maduras (IG alcance / TikTok vistas): Academy punto de equilibrio 13 / 404 · Lunes retenciones 16 / 365 · cartera 18 / 129 · diagnóstico 5 dic 15 / 98.
+
+### Mejores y peor
+1. **Diagnóstico «Faltan 19 días» con foto de los socios (sáb 12, E15) · IG 36 de alcance (×2 la media), 5 interacciones y 1 guardado (lo único que se movió en IG), TikTok 383 (vs. 98 del sábado anterior sin foto).** Las personas como protagonista de la oferta cambian el resultado.
+2. **Compras sin comprobante (mié 16, 10:00) · TikTok 428, la mejor de la semana.** Caso en RD$ donde la cifra es dinero que la persona pierde (RD$ 18,000.00 de ITBIS).
+- **Peor: LinkedIn de página en conjunto · 12 impresiones en 7 días con ~11 publicaciones** (plan, dos series y compliance). Y la pregunta A/B/C (E17) no generó ni un comentario.
+
+### Aprendizajes
+1. **Personas como tema: tercera confirmación.** Equipo (27 nov), Navidad pendiente y ahora la oferta con foto (E15): cada pieza con rostros reales duplica el alcance de IG. Pero la misma foto grupal ya se usó 5 veces: hacen falta fotos nuevas.
+2. **TikTok premia fecha concreta y dinero concreto a las 10:00.** Lunes Fiscal, compras (ITBIS perdido) y diagnóstico con foto: 371–428. Es la mejor semana por post desde noviembre.
+3. **Más volumen no es más alcance.** Con ~2 publicaciones diarias en IG y LinkedIn (tres series en paralelo) la página de LinkedIn cayó a 12 impresiones e Instagram perdió 13 seguidores (el doble que la semana anterior). Conviene coordinar las series con el plan y bajar a 1 publicación diaria por red.
+
+### Resultado de experimentos anteriores
+- **E15 (foto real en la oferta): positivo. Se adopta.** IG 36 vs. 13–15; TikTok 383 vs. 98. Toda oferta lleva personas reales cuando haya fotos nuevas.
+- **E16 (TikTok 10:00 vs. 18:00): provisional a favor de las 10:00.** 10:00 → 428 (mié 16); 18:00 → 371 (lun 14) y 199 (jue 17, un día). Falta el sáb 19 (10:00) y la muestra de 21–27 dic. Metricool también marca las 10:00 como pico de TikTok. Se cierra el 25 dic; mientras, la semana 28 dic–3 ene va toda a las 10:00.
+- **E17 (pregunta cerrada A/B/C): negativo. Se abandona.** 0 comentarios en IG, FB y TikTok; LinkedIn 2 impresiones. Con esta audiencia los comentarios no salen de una pregunta, salen de las piezas con personas.
+- **E18 (LinkedIn corto) y E19 (oferta con entregable):** salen 21–27 dic; se evalúan el 25 dic y el 1 ene.
+- **E5 (encuesta LinkedIn):** sigue sin resultado.
+
+### Experimentos para la semana 28 dic–3 ene
+- **E20 · Fórmula + caso en RD$ en la educativa.** Conciliación bancaria (mié 30): 485,000.00 − 62,500.00 + 18,000.00 = RD$ 440,500.00. Control: educativas sin fórmula (cartera 129 y compras 428 en TikTok; 13–18 en IG). Métrica: vistas TikTok, alcance y guardados IG.
+- **E21 · Instagram + Facebook a las 11:00** (pico de Metricool lun, mié y jue) el lun 28, mié 30 y jue 31; control: 12:00 el vie 1 y sáb 2 y la media histórica de las 12:00 (12–18 por pieza). Ojo: semana de feriados, se compara con cautela.
+- LinkedIn sigue corto (E18) y TikTok todo a las 10:00.
+
+### Vencimientos verificados para el Lunes Fiscal del 28 dic
+- **Jueves 31 de diciembre:** cuarta cuota del RST de personas jurídicas (ingresos y compras) y tercera cuota del anticipo del ISR de personas físicas y sucesiones indivisas con actividades no comerciales (Calendario tributario 2026 de siemprealdia.co, basado en el Calendario del contribuyente 2026 de la DGII, y revistamercado.do, 9 dic 2026, que cita el mismo calendario). **Amnistía fiscal de la Ley 30-26: vence el 31 de diciembre** (noticia DGII ya verificada el 11 dic). Nada entre el 28 y el 30. La página de la DGII no se pudo abrir hoy desde aquí; las tres fuentes coinciden.
+- **Enero 2027** (calendario oficial leído el 8 dic): feriados vie 1 y lun 4; IR-17 e IR-3 lun 11; anticipo ISR y 606/607/608/609 vie 15; IT-1 e ISC mié 20; IR-2 y Activos de cierre 30 sep jue 28. TSS de diciembre: primeros tres días hábiles (mar 5, mié 6, jue 7); las piezas dicen «primeros días hábiles» sin fecha exacta.
+
+### Programado para 28 dic–3 ene (Metricool, autoPublish; 19 publicaciones nuevas verificadas)
+| Día | IG + FB | LinkedIn 11:00 | TikTok 10:00 | Google Business 12:00 |
+|---|---|---|---|---|
+| Lun 28 | 11:00 Lunes Fiscal: jueves 31, tres fechas que no esperan a enero (E21) | sí | sí | sí |
+| Mar 29 | (otra sesión) 12:00 Martes Emprendedor: crecer consume caja | (otra sesión) | (otra sesión) | — |
+| Mié 30 | 11:00 ¿Tu banco y tus libros dicen lo mismo? Conciliación (E20, E21) | sí | sí | sí |
+| Jue 31 | 11:00 Academy: tu toma física de hoy define tu costo de ventas (E21) | sí | sí (contenido de marca) | sí |
+| Vie 1 | 12:00 Feliz 2027 | sí | sí | — |
+| Sáb 2 | 12:00 Diagnóstico «¿Quién va a llevar tus números en 2027?» | sí | sí (contenido de marca) | sí |
+
+Tarea de comunidad: responder cada respuesta a «¿cuál es la meta número uno de tu negocio?» (vie 1) y cada «DIAGNÓSTICO» (sáb 2) con el guion de WhatsApp.
+
+### Guiones de video para el equipo (IG, FB, TikTok y YouTube Shorts)
+**V15 · Mié 30 · «¿Tu banco cuadra?».** 0–2.4 s cortinilla · 2.4–5 s texto «¿Tu banco y tus libros dicen lo mismo?» · 5–24 s socio a cámara con un estado de cuenta: «Toma el saldo del banco al 31. Réstale los cheques que emitiste y no han cobrado, súmale los depósitos que hiciste y el banco aún no refleja. Ese número tiene que ser igual al de tus libros. Si no cuadra, casi siempre es un cargo bancario sin registrar.» · 24–28 s «Guárdalo para el 31» · 1.5 s cierre de marca.
+**V16 · Sáb 2 · «Quién lleva tus números» (personas como tema).** 0–2.4 s cortinilla · 2.4–5 s texto «Nosotros llevamos tus números» · 5–24 s tres personas del equipo, 5–6 s cada una: nombre, área y «En 2027 te ayudo con…» (una frase) · 24–28 s «Escríbenos DIAGNÓSTICO» · 1.5 s cierre de marca. Pedir autorización a cada persona.
+
+### Pendientes para Gilberto
+- **Fotos nuevas del equipo o de los socios trabajando** (E15 adoptado; la foto grupal ya salió 5 veces).
+- **Coordinar las series de otras sesiones** (compliance 14–22 dic a las 8:00, Viernes de Control, Martes Emprendedor hasta el 5 ene): con ~2 publicaciones diarias bajan LinkedIn e IG. Propuesta: 1 publicación por red al día.
+- **Revisar en Metricool las publicaciones de TikTok de las series:** siguen sin aparecer en la analítica.
+- Fecha de la próxima cohorte de PGAM Academy (las piezas siguen con «Pregunta por la próxima cohorte»).
+- Compartir desde su perfil personal de LinkedIn; resultado de E5; revisar el panel de Google Business (0 vistas en Metricool).
