@@ -673,3 +673,73 @@ Tarea de comunidad: responder cada respuesta a «¿cuál es la meta número uno 
 - **Revisar en Metricool las publicaciones de TikTok de las series:** siguen sin aparecer en la analítica.
 - Fecha de la próxima cohorte de PGAM Academy (las piezas siguen con «Pregunta por la próxima cohorte»).
 - Compartir desde su perfil personal de LinkedIn; resultado de E5; revisar el panel de Google Business (0 vistas en Metricool).
+
+---
+
+## Viernes 25 de diciembre de 2026 · Semana 10 (18–24 dic)
+
+**Contexto.** Piezas del plan: diagnóstico «Faltan 12 días» (sáb 19, sin foto), Lunes Fiscal IT-1 (lun 21, TikTok 18:00), amnistía fiscal (mié 23, TikTok 10:00) y Feliz Navidad con la foto del equipo (jue 24, TikTok 10:00, un día de datos). De otras sesiones: Viernes de Control KPI (vie 18), Martes Emprendedor (mar 22), compliance 7/9 a 9/9 (18–22 dic, 8:00) y **dos publicaciones casi idénticas de «Feliz Nochebuena» el jue 24 a las 18:05 y 19:02** (IG, FB y TikTok). Esta corrida programa **4–10 ene** (28 dic–3 ene ya estaba programado).
+
+**Hallazgo técnico.** Las piezas de las series no aparecían en TikTok porque **TikTok Business rechaza imágenes PNG** («The 'image/png' type is not allowed, use 'image/jpeg'…»): fallaron Viernes de Control (18 dic), Martes Emprendedor (22 dic) y la segunda Nochebuena (24 dic). El diagnóstico del sáb 19 también falló en TikTok (error 40002, «request parameter type is incorrect»). Las piezas del plan suben en JPG y sí publican. **Siguen en PNG y van a fallar en TikTok:** Martes Emprendedor 29 dic y 5 ene y Viernes de Control 8 ene (otra sesión; no se pudieron convertir desde aquí porque el servidor de imágenes de Metricool no es accesible).
+
+### Métricas (18–24 dic) vs. semana 9 (11–17 dic)
+
+| Red | Seguidores | Alcance / vistas | Interacciones | vs. semana 9 |
+|---|---|---|---|---|
+| Instagram | 1,494 (−4; 5 ganados, 10 perdidos) | Alcance de cuenta 150 · vistas 506 · piezas del plan: 23 de alcance medio (Navidad 54, diagnóstico 14, amnistía 13, Lunes 11); series: KPI 17, compliance 10–20, Martes Emprendedor 11, Nochebuenas 25 y 14 | 7 en piezas del plan (6 en Navidad) · 0 guardados | Cuenta 119 → 150 (+26 %); vistas 376 → 506 (+35 %); por pieza 18 → 23 (+28 %) |
+| Facebook | 31 (=) | 9 vistas de contenido · Navidad 5 impresiones y 4 de alcance (la única pieza con alcance) | 2 | 3 → 9 vistas |
+| LinkedIn (página) | 37 (=) | 52 impresiones de contenido (KPI 27, compliance 8, Lunes 5, resto 0–2) | 5 clics; Lunes 1 clic y 1 reacción | 12 → 52 (×4.3) |
+| TikTok | 34 (+2) | 1,708 vistas de video en el período · 3 posts del plan publicados: 450 por post (Lunes 479, amnistía 473, Navidad 398 en un día); Nochebuena 155 | 7 interacciones · 8 visitas al perfil | Por post 345 → 450 (+30 %); vistas totales 1,832 → 1,708 (−7 %, por los 4 posts que fallaron) |
+| Google Business Profile | — | 0 vistas de publicaciones (10 semanas) · 4 publicaciones | — | Igual |
+| YouTube | 29 (=) | 14 vistas, sin videos nuevos | — | 17 → 14 |
+
+Piezas de la semana 9 ya maduras (IG alcance / TikTok vistas): diagnóstico con foto 12 dic 43 (6 interacciones, 1 guardado) / 384 · compras sin comprobante 14 / 432 · Academy punto de reorden 18 / 459 · Lunes 606/607 12 / 374.
+
+### Mejores y peor
+1. **Feliz Navidad con la foto del equipo (jue 24) · IG 54 de alcance (×4 el resto), 99 vistas y 6 interacciones; FB 5 impresiones; TikTok 398 en su primer día.** Personas como tema, otra vez.
+2. **Lunes Fiscal «Hoy vence tu IT-1» (lun 21) · TikTok 479 (la mejor del mes) y en LinkedIn 5 impresiones con 1 clic y 1 reacción (post corto, E18).** Junto con la amnistía (473): fecha concreta + consecuencia concreta.
+- **Peor: diagnóstico «Faltan 12 días» (sáb 19) · IG 14, LinkedIn 2, FB 0 y no se publicó en TikTok (error 40002).** Sexta cuenta regresiva sin rostro; el formato está agotado.
+
+### Aprendizajes
+1. **Personas: cuarta confirmación.** Cada pieza con el equipo multiplica por 3–4 el alcance de IG y es la única que mueve Facebook. Pero dos Nochebuenas casi iguales el mismo día se canibalizaron (25 y 14): una sola pieza de personas, bien hecha, rinde más.
+2. **El formato técnico se estaba comiendo el alcance.** TikTok rechaza PNG: las series llevaban tres semanas sin salir en TikTok. Regla: todo lo que va a TikTok sube en JPG, y cada viernes se revisan los errores de publicación de la semana.
+3. **En TikTok la hora no mueve la aguja; el tema sí.** 10:00 y 18:00 rinden igual (E16). Lo que separa 400+ de 100–150 es una fecha concreta o dinero concreto en el titular.
+
+### Resultado de experimentos anteriores
+- **E16 (TikTok 10:00 vs. 18:00): cerrado, sin diferencia.** 10:00 → 422 de media (compras 432, diagnóstico 12 dic 384, amnistía 473, Navidad 398); 18:00 → 437 (Lunes 606/607 374, Academy reorden 459, Lunes IT-1 479). Se fija TikTok a las 10:00 (pico de Metricool) para quitar la variable.
+- **E18 (LinkedIn corto): provisional positivo.** Lunes IT-1 corto: 5 impresiones, 1 clic, 1 reacción vs. 0–4 de los largos; amnistía y Navidad con 1–2 días de datos. Se mantiene corto; los posts cortos con ejemplo de las series (KPI 27) siguen siendo los mejores de la página.
+- **E19 (oferta con entregable):** sale dom 27; se evalúa el 1 ene. **E20 y E21:** salen 28–31 dic; se evalúan el 1 y el 8 ene.
+- **E5 (encuesta LinkedIn):** sigue sin resultado.
+
+### Experimentos para la semana 4–10 ene
+- **E22 · Carrusel de 3 láminas en la educativa.** Depreciación fiscal (mié 6): carrusel en IG+FB, documento PDF en LinkedIn y post de 3 fotos en TikTok, con fórmula y caso en RD$ (800,000.00 × 25 % = 200,000.00). Control: educativas de imagen única (IG 13–18, 0–1 guardados; TikTok 129–432). Métrica: alcance y guardados IG, impresiones LinkedIn, vistas TikTok.
+- **E23 · IG+FB a las 13:00** (pico de Instagram en Metricool lun y mié) el lun 4 y mié 6; control a las 12:00 el jue 7 y sáb 9, y E21 (11:00) de la semana anterior.
+- Se mantienen: TikTok 10:00, LinkedIn corto a las 11:00, fórmula + caso en Academy, oferta con entregable (sin foto nueva disponible).
+
+### Vencimientos verificados para el Lunes Fiscal del 4 ene
+- **TSS de diciembre: jueves 7 de enero de 2027** (primeros tres días hábiles del mes, Ley 87-01 art. 16; 1 y 4 de enero feriados). Fuente: siemprealdia.co, calendario de pagos a la TSS (cita tss.gob.do; no se pudo abrir la TSS directamente).
+- Calendario del contribuyente 2026 de la DGII (dgii.gov.do, incluye enero 2027): feriados 1, 4, 21 y 25 de enero. Por fecha (siemprealdia.co, obligaciones de enero, coincide con lo leído el 8 dic): IR-17 e IR-3 lun 11 (el 10 cae domingo); anticipo ISR y 606/607/608/609 vie 15; IT-1 e ISC mié 20; IR-2 cierre 30 sep jue 28.
+- Depreciación (pieza del mié 6): tasas 5 % / 25 % / 15 %, adiciones de categorías 2 y 3 al 50 % el primer año y sin ITBIS (folleto «Gastos admitidos» de la DGII, agosto 2026); cuenta por saldo en categorías 2 y 3 (siemprealdia.co). La Ley 30-26 añade depreciación acelerada, sin cambiar las tasas ordinarias; no se menciona en la pieza.
+
+### Programado para 4–10 ene (Metricool, autoPublish; 16 publicaciones nuevas, todas en JPG)
+| Día | IG + FB | LinkedIn 11:00 | TikTok 10:00 | Google Business 12:00 |
+|---|---|---|---|---|
+| Lun 4 (feriado) | 13:00 Lunes Fiscal: la TSS de diciembre vence el jueves 7 (E23) | sí | sí | sí |
+| Mar 5 | (otra sesión) Martes Emprendedor: reserva de 3 meses | (otra sesión) | (otra sesión, PNG: fallará) | — |
+| Mié 6 | 13:00 Carrusel: ¿cuánto puedes depreciar en tu cierre 2026? (E22, E23) | PDF | 3 fotos | sí |
+| Jue 7 | 12:00 Academy: ¿cuánto colchón tiene tu negocio para enero? (capital de trabajo, Diplomado) | sí | sí (contenido de marca) | sí |
+| Vie 8 | (otra sesión) Viernes de Control KCI | (otra sesión) | (otra sesión, PNG: fallará) | (otra sesión) |
+| Sáb 9 | 12:00 Diagnóstico «Tu agenda fiscal de enero, en 20 minutos» | sí | sí (contenido de marca) | sí |
+
+Tarea de comunidad: responder cada «DIAGNÓSTICO» (sáb 9) con el guion de WhatsApp y cada pregunta del carrusel de depreciación.
+
+### Guiones de video para el equipo (IG, FB, TikTok y YouTube Shorts)
+**V17 · Mié 6 · «Tu depreciación en 30 segundos».** 0–2.4 s cortinilla · 2.4–5 s texto «¿Cuánto puedes depreciar?» · 5–24 s socio a cámara: «Para el cierre, la ley da tres tasas: 5 % para edificios, 25 % para vehículos livianos, mobiliario y computadoras, y 15 % para lo demás. En las dos últimas la tasa se aplica al saldo de la cuenta. Si compraste activos este año, solo la mitad entra este año y la otra mitad el próximo, y siempre sin el ITBIS.» · 24–28 s «Guárdalo para tu cierre» · 1.5 s cierre de marca.
+**V18 · Sáb 9 · «Te presento a quien lleva tus números» (personas como tema).** 0–2.4 s cortinilla · 2.4–5 s texto «Enero, con calma» · 5–24 s dos o tres personas del equipo en su puesto: nombre, área y «En enero te ayudo con…» (una frase cada una) · 24–28 s «Escríbenos DIAGNÓSTICO» · 1.5 s cierre de marca. Pedir autorización a cada persona.
+
+### Pendientes para Gilberto
+- **Volver a subir en JPG las imágenes de las series en TikTok** (Martes Emprendedor 29 dic y 5 ene, Viernes de Control 8 ene): en PNG TikTok las rechaza. Y revisar el diagnóstico del 19 dic (error 40002).
+- **Fotos nuevas del equipo** (la de la Navidad del 24 fue la mejor pieza; si las fotos de @Kheiner.pics y @annvisual_ de la Nochebuena se pueden reutilizar, irían en la oferta del 9 ene).
+- Evitar publicaciones duplicadas el mismo día (dos Nochebuenas casi iguales el 24).
+- Fecha de la próxima cohorte de PGAM Academy y cursos del Q1 2027 (las piezas siguen con «Pregunta por la próxima cohorte»).
+- Google Business sigue en 0 vistas en Metricool: revisar el panel del perfil. Resultado de E5.
