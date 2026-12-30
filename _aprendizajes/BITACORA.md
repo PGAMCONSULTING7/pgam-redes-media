@@ -743,3 +743,30 @@ Tarea de comunidad: responder cada «DIAGNÓSTICO» (sáb 9) con el guion de Wha
 - Evitar publicaciones duplicadas el mismo día (dos Nochebuenas casi iguales el 24).
 - Fecha de la próxima cohorte de PGAM Academy y cursos del Q1 2027 (las piezas siguen con «Pregunta por la próxima cohorte»).
 - Google Business sigue en 0 vistas en Metricool: revisar el panel del perfil. Resultado de E5.
+
+## Tanda especial del 30 dic 2026 (sesión con Gilberto): calendario laboral, calendario tributario, marbete y responsabilidad social
+
+**Ya programado en Metricool. No duplicar en las corridas del viernes.** Piezas en `2026-12/` y `2027-01/` (JPG); verticales 9:16 para Estados de WhatsApp en `2027-01/whatsapp/`.
+
+| Fecha | Hora | Pieza |
+|---|---|---|
+| Mié 30 dic | 17:00 | Calendario laboral 2027 (+ Short de YouTube) |
+| Jue 31 dic | 8:00 | Responsabilidad social 1/4: fin de año |
+| Dom 3 ene | 10:00 | Calendario tributario de enero |
+| Lun 4 ene | 8:00 | Marbete: montos (+ Short de YouTube) |
+| Jue 7 | 8:00 | Hoy vence TSS |
+| Lun 11 | 8:00 | Hoy vencen IR-3 e IR-17 |
+| Mié 13 | 12:00 | Responsabilidad social 2/4: estafas |
+| Jue 14 | 8:00 | Marbete en línea hasta el 17 |
+| Vie 15 | 8:00 | Hoy vencen 606-609 y anticipo |
+| Mié 20 | 8:00 | Hoy vence IT-1 |
+| Sáb 23 | 10:00 | Responsabilidad social 3/4: primeros auxilios |
+| Lun 25 | 8:00 | Marbete: última semana |
+| Jue 28 | 8:00 | Hoy vence IR-2 (cierre 30 sep) |
+| Vie 29 | 8:00 | Marbete: último llamado |
+| Sáb 30 | 10:00 | Responsabilidad social 4/4: oficina responsable |
+
+- **Pedido de Gilberto:** recordatorio el mismo día de cada vencimiento del calendario tributario. Al 30 dic la DGII solo ha publicado enero de 2027 (Calendario del Contribuyente 2026, pág. 14); para febrero en adelante, verificar el calendario oficial 2027 antes de programar. TSS 2027 (tss.gob.do): 3 feb, 3 mar, 5 abr, 5 may, 3 jun, 5 jul, 4 ago, 3 sep, 5 oct, 3 nov, 3 dic.
+- **Hashtags fijos de Gilberto** en todas las redes salvo Google Business: #pgamconsulting #cmrcatering #ryk_organico_artesanal.
+- **Fuentes:** feriados en mt.gob.do; marbete en dgii.gov.do (Res. DDG-AR1-2026-00009): RD$ 2,000 hasta 2021, RD$ 4,000 desde 2022, en línea hasta 17 ene, sin recargo hasta 31 ene, luego RD$ 2,000 adicionales.
+- **X (Typefully):** con esta tanda enero llega a los 10 posts del plan gratuito.
