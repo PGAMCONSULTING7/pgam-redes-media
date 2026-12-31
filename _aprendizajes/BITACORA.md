@@ -773,3 +773,4 @@ Tarea de comunidad: responder cada «DIAGNÓSTICO» (sáb 9) con el guion de Wha
 
 ## Felicitación de medianoche, 31 dic 2026, 23:55 (pedido de Gilberto)
 - Pieza `2026-12/2026-12-31-feliz-2027-medianoche.jpg` (reloj a las 11:55) para IG, FB, LinkedIn, TikTok y Google Business; Short `2026-12/2026-12-31-short-feliz-2027.mp4`; vertical en `2027-01/whatsapp/`. No duplicar.
+- Versión final con fuegos artificiales y confeti (pedido de Gilberto): archivos terminados en `-fuegos`; reemplazan a los anteriores.
