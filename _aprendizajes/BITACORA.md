@@ -770,3 +770,6 @@ Tarea de comunidad: responder cada «DIAGNÓSTICO» (sáb 9) con el guion de Wha
 - **Hashtags fijos de Gilberto** en todas las redes salvo Google Business: #pgamconsulting #cmrcatering #ryk_organico_artesanal.
 - **Fuentes:** feriados en mt.gob.do; marbete en dgii.gov.do (Res. DDG-AR1-2026-00009): RD$ 2,000 hasta 2021, RD$ 4,000 desde 2022, en línea hasta 17 ene, sin recargo hasta 31 ene, luego RD$ 2,000 adicionales.
 - **X (Typefully):** con esta tanda enero llega a los 10 posts del plan gratuito.
+
+## Felicitación de medianoche, 31 dic 2026, 23:55 (pedido de Gilberto)
+- Pieza `2026-12/2026-12-31-feliz-2027-medianoche.jpg` (reloj a las 11:55) para IG, FB, LinkedIn, TikTok y Google Business; Short `2026-12/2026-12-31-short-feliz-2027.mp4`; vertical en `2027-01/whatsapp/`. No duplicar.
