@@ -776,3 +776,72 @@ Tarea de comunidad: responder cada «DIAGNÓSTICO» (sáb 9) con el guion de Wha
 - Versión final con fuegos artificiales y confeti (pedido de Gilberto): archivos terminados en `-fuegos`; reemplazan a los anteriores.
 - Versión publicada: archivos terminados en `-final` (añade «¡Dios les bendiga en abundancia!», pedido de Gilberto).
 - Gilberto decidió dejar solo la felicitación del 31 dic a las 23:55. Las del 1 de enero (IG, FB, LinkedIn, TikTok y X) pasaron a borrador: no reprogramarlas.
+
+---
+
+## Viernes 1 de enero de 2027 · Semana 11 (25–31 dic)
+
+**Contexto.** Semana de feriados. Piezas del plan: toma física (sáb 26), diagnóstico «3 prioridades» (dom 27, E19), Lunes Fiscal «jueves 31» (lun 28, E21), conciliación bancaria (mié 30, E20 y E21) y Academy costo de ventas (jue 31, un día de datos). De la tanda con Gilberto: calendario laboral 2027 (mié 30, 17:00), responsabilidad social 1/4 (jue 31, 8:00) y Feliz 2027 (jue 31, 23:55, horas de datos). Otra sesión: Martes Emprendedor (mar 29). Esta corrida programa **11–17 ene** (4–10 ene ya estaba programado).
+
+### Métricas (25–31 dic) vs. semana 10 (18–24 dic)
+
+| Red | Seguidores | Alcance / vistas | Interacciones | vs. semana 10 |
+|---|---|---|---|---|
+| Instagram | 1,488 (−8) | Alcance de cuenta 159 · vistas 525 · por pieza 13 (toma física 19, diagnóstico 16, Lunes 16, conciliación 13, calendario 13, Martes 11, Academy 10, RS1 8) | 3 · 1 guardado (conciliación) | Cuenta 150 → 159 (+6 %); vistas +4 %; por pieza 23 → 13 (la semana anterior la subió la Navidad con el equipo, hoy 102) |
+| Facebook | 31 (=) | 8 vistas de contenido · 2 impresiones en 9 posts | 0 | 9 → 8 |
+| LinkedIn (página) | 38 (+1) | 186 impresiones de contenido · calendario laboral 123; el resto 1–8 | 4 reacciones · 1 clic | 52 → 186 (×3.6) |
+| TikTok | 35 (+1) | 3,602 vistas en el período · 7 posts, 440 de media (calendario 608, diagnóstico 436, Academy 431 en un día, conciliación 420, RS1 410, Lunes 400, toma física 372) | ~22 | Vistas ×2.1 (7 posts publicados vs 3); por post 450 → 440 |
+| Google Business Profile | — | 0 vistas de publicaciones (11 semanas) | — | Igual |
+| YouTube | 29 (=) | 5 vistas | — | 14 → 5 |
+
+**Falló:** Martes Emprendedor del 29 dic no salió en TikTok (PNG, como se anticipó).
+
+### Mejores y peor
+1. **Calendario laboral 2027 (mié 30, 17:00) · LinkedIn 123 impresiones (récord de la página, ×15 la media), TikTok 608 (la mejor del mes).** Pieza de referencia útil para cualquiera (no solo para quien declara), de las que se guardan y se comparten.
+2. **Diagnóstico «Empieza enero con 3 prioridades» (dom 27, E19) · TikTok 436 (vs 97 de la última cuenta regresiva), IG 16.** Decir qué se lleva la persona funciona mejor que la urgencia.
+- **Peor: el plan en LinkedIn y todo Facebook.** Lunes Fiscal y diagnóstico con 1 impresión en LinkedIn; Facebook 2 impresiones con 9 publicaciones.
+
+### Aprendizajes
+1. **La utilidad general le gana al tema fiscal estrecho en LinkedIn.** Un calendario de feriados rindió 15 veces la media; las piezas fiscales cortas siguen en 1–8. Conviene una pieza de referencia guardable por semana.
+2. **TikTok tiene un piso estable de ~400 vistas por post** a cualquier hora y en cualquier tema del plan; el total sube con cada post que sí se publica (3 → 7 posts: ×2 vistas). Los PNG de las series son la fuga principal.
+3. **Instagram sin personas se queda en 8–19 de alcance**, y la hora (11:00 vs 12:00) no lo cambia. La palanca sigue siendo la foto del equipo (Navidad llegó a 102).
+
+### Resultado de experimentos anteriores
+- **E19 (oferta con entregable): positivo. Se adopta.** TikTok 436 vs 97; IG 16 vs 13–14; LinkedIn 1 (igual que siempre).
+- **E20 (fórmula + caso en RD$): positivo. Se adopta.** Conciliación TikTok 420 e IG con el único guardado de la semana; Academy costo de ventas 431 en un día. Control sin fórmula: TikTok 129–432.
+- **E21 (IG+FB a las 11:00): sin diferencia. Se cierra.** 11:00 → 16, 13, 10 (media 13); 12:00 → 16, 11 (media 13.5).
+- **E18 (LinkedIn corto):** sin conclusión; el tema pesa más que la longitud. Se mantiene corto.
+- **E22 y E23:** salen 4–10 ene; se evalúan el 8 ene. **E5:** sigue sin resultado.
+
+### Experimentos para la semana 11–17 ene
+- **E24 · Pieza de referencia guardable en la educativa.** «Antes de enviar tu 606, 4 revisiones» (jue 14, el día antes del vencimiento). Control: educativas de fórmula (TikTok 420–431, IG 13, LinkedIn 7). Métrica: impresiones LinkedIn, vistas TikTok, guardados y compartidos IG.
+- **E25 · Franja de la tarde** (la del calendario laboral): Academy costo promedio (mié 13) en IG+FB, LinkedIn y Google a las 17:00 y TikTok a las 18:00. Control: educativa (jue 14) y oferta (sáb 16) a 12:00 / 11:00 / 10:00.
+- Se mantienen: oferta con entregable y con personas (foto del equipo de la Navidad, segundo uso), fórmula + caso en Academy, JPG en todo.
+
+### Verificación de contenido
+- 606/607 vie 15 e IT-1 mié 20: Calendario del contribuyente DGII (ya verificado el 8 y el 25 dic).
+- Revisiones del 606: instructivo de llenado del Formato 606 de la DGII (alertas «RNC/Cédula inactivo», «NCF no habilitado», «NCF no existe», «NCF ya reportado») y siemprealdia.co («El ITBIS facturado por un proveedor no constituye automáticamente un crédito fiscal»). Por eso la pieza dice que el ITBIS «podría no servirte como adelanto», sin afirmar que se pierde siempre.
+- Precios de Academy: los del Q4 (RD$4,200 / RD$6,500); no hay fecha de cohorte.
+
+### Programado para 11–17 ene (Metricool, autoPublish; 12 publicaciones nuevas, JPG)
+| Día | IG + FB | LinkedIn | TikTok | Google Business |
+|---|---|---|---|---|
+| Lun 11 | (tanda 30 dic) 8:00 Hoy vencen IR-3 e IR-17 (hace de Lunes Fiscal) | 8:00 | 8:00 | 8:00 |
+| Mar 12 | (otra sesión) Martes Emprendedor: formalización | 11:00 | 10:00 (PNG: fallará) | — |
+| Mié 13 | (tanda 30 dic) 12:00 RS 2/4 estafas · **17:00 Academy: costo promedio ponderado (E25)** | 17:00 | 18:00 (contenido de marca) | 17:00 |
+| Jue 14 | (tanda) 8:00 marbete · **12:00 Antes de enviar tu 606, 4 revisiones (E24)** | 11:00 | 10:00 | 12:00 |
+| Vie 15 | (tanda) 8:00 Hoy vencen 606-609 · (otra sesión) Viernes de Control | sí | 10:00 (PNG: fallará) | sí |
+| Sáb 16 | **12:00 Diagnóstico «Tu 2027, con este equipo de tu lado» (foto del equipo)** | 11:00 | 10:00 (contenido de marca) | 12:00 |
+
+Tarea de comunidad: responder cada «DIAGNÓSTICO» (sáb 16) con el guion de WhatsApp y cada pregunta del 606.
+
+### Guiones de video para el equipo (IG, FB, TikTok y YouTube Shorts)
+**V19 · Mié 13 · «¿Cuánto te cuesta cada unidad?».** 0–2.4 s cortinilla · 2.4–5 s texto «¿A cuánto te cuesta cada unidad?» · 5–24 s socio a cámara con una calculadora: «Tenías 200 unidades a 500 pesos y compraste 300 a 560. No cuestan 500 ni 560: suma todo, 268 mil pesos, y divídelo entre 500 unidades. 536 pesos cada una. Si vendes pensando que te costó 500, tu margen es menor de lo que crees.» · 24–28 s «Pregunta por PGAM Academy» · 1.5 s cierre de marca.
+**V20 · Jue 14 · «Tu 606 en 4 revisiones».** 0–2.4 s cortinilla · 2.4–5 s texto «Tu 606 vence mañana» · 5–24 s persona del equipo frente a la pantalla, contando con los dedos: RNC del proveedor activo, NCF válido y a tu nombre, fechas de diciembre, ITBIS que cuadra · 24–28 s «Guárdalo para cada mes» · 1.5 s cierre de marca.
+
+### Pendientes para Gilberto
+- **Volver a subir en JPG las piezas de las series en TikTok:** Martes Emprendedor 5 y 12 ene y Viernes de Control 8 y 15 ene siguen en PNG y van a fallar (el del 29 dic ya falló). Desde aquí no se pueden convertir: el servidor de imágenes de Metricool no es accesible.
+- Fotos nuevas del equipo trabajando (la de la Navidad ya va por su segundo uso).
+- Precios y fecha de la próxima cohorte de PGAM Academy para Q1 2027 (se usan los del Q4).
+- Facebook: 2 impresiones con 9 posts. ¿Invitar contactos a seguir la página o dejar de priorizarla?
+- Google Business sigue en 0 vistas: revisar el panel del perfil. Resultado de E5.
